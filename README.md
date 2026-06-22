@@ -2,6 +2,8 @@
 
 Easy Mark is a lightweight Tauri desktop workspace for browsing and editing Markdown, limited MDX, HTML, and text documents. The current implementation provides the rebranded application shell plus secure workspace and document command boundaries.
 
+![Easy Mark screenshot](screenshot.png)
+
 ## Supported formats
 
 - Markdown: `.md`, `.markdown`
